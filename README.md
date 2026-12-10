@@ -13,7 +13,15 @@
 </div>
 
 ---
+## DSA Analytics
 
+<div align="center">
+
+<img src="./dashboard.svg" width="100%" alt="DSA Analytics Dashboard"/>
+
+</div>
+
+---
 ## Solution Archive
 | # | Problem | Platform | Difficulty | Date Solved | Time |
 |---|---------|----------|------------|-------------|------|
