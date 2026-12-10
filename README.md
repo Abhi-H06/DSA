@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="./dashboard.svg" width="100%" alt="DSA Analytics Dashboard"/>
+<img src="./dashboard.svg?v=3" width="100%" alt="DSA Analytics Dashboard"/>
 
 </div>
 
