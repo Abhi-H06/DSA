@@ -69,3 +69,4 @@
 | 42 | [Remove Duplicates from Sorted List](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20List) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | 11 Dec 2026 | 11:22 pm |
 | 43 | [Missing Number](./LeetCode/Easy/Missing%20Number) | [LeetCode](https://leetcode.com/problems/missing-number/) | Easy | 14 Dec 2026 | 11:45 pm |
 | 44 | [Single Number](./LeetCode/Easy/Single%20Number) | [LeetCode](https://leetcode.com/problems/single-number/) | Easy | 15 Dec 2026 | 09:30 pm |
+| 45 | [Best Time to Buy and Sell Stock III](./LeetCode/Hard/Best%20Time%20to%20Buy%20and%20Sell%20Stock%20III) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Hard | 15 Dec 2026 | 09:41 pm |
