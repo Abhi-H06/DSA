@@ -1,11 +1,11 @@
 {
-  "totalSolved": 43,
-  "currentStreak": 1,
+  "totalSolved": 44,
+  "currentStreak": 2,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-14",
+  "lastSyncDate": "2026-12-15",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 24,
+    "easy": 25,
     "medium": 15,
     "hard": 4,
     "basic": 0
@@ -53,7 +53,8 @@
     "LeetCode_Defanging_an_IP_Address": true,
     "LeetCode_Find_Missing_Elements": true,
     "LeetCode_Remove_Duplicates_from_Sorted_List": true,
-    "LeetCode_Missing_Number": true
+    "LeetCode_Missing_Number": true,
+    "LeetCode_Single_Number": true
   },
   "activityHistory": {
     "2025-12-15": 1,
@@ -81,9 +82,10 @@
     "2026-12-02": 1,
     "2026-12-10": 3,
     "2026-12-11": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   },
   "todayProblems": [
-    "Missing Number"
+    "Single Number"
   ]
 }
