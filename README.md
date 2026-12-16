@@ -70,3 +70,4 @@
 | 43 | [Missing Number](./LeetCode/Easy/Missing%20Number) | [LeetCode](https://leetcode.com/problems/missing-number/) | Easy | 14 Dec 2026 | 11:45 pm |
 | 44 | [Single Number](./LeetCode/Easy/Single%20Number) | [LeetCode](https://leetcode.com/problems/single-number/) | Easy | 15 Dec 2026 | 09:30 pm |
 | 45 | [Best Time to Buy and Sell Stock III](./LeetCode/Hard/Best%20Time%20to%20Buy%20and%20Sell%20Stock%20III) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Hard | 15 Dec 2026 | 09:41 pm |
+| 46 | [Buy Two Chocolates](./LeetCode/Easy/Buy%20Two%20Chocolates) | [LeetCode](https://leetcode.com/problems/buy-two-chocolates/) | Easy | 16 Dec 2026 | 10:59 pm |
