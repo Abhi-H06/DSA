@@ -71,3 +71,4 @@
 | 44 | [Single Number](./LeetCode/Easy/Single%20Number) | [LeetCode](https://leetcode.com/problems/single-number/) | Easy | 15 Dec 2026 | 09:30 pm |
 | 45 | [Best Time to Buy and Sell Stock III](./LeetCode/Hard/Best%20Time%20to%20Buy%20and%20Sell%20Stock%20III) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Hard | 15 Dec 2026 | 09:41 pm |
 | 46 | [Buy Two Chocolates](./LeetCode/Easy/Buy%20Two%20Chocolates) | [LeetCode](https://leetcode.com/problems/buy-two-chocolates/) | Easy | 16 Dec 2026 | 10:59 pm |
+| 47 | [Running Sum of 1d Array](./LeetCode/Easy/Running%20Sum%20of%201d%20Array) | [LeetCode](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | 17 Dec 2026 | 08:05 pm |
