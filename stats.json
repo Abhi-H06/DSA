@@ -1,12 +1,12 @@
 {
-  "totalSolved": 48,
+  "totalSolved": 49,
   "currentStreak": 1,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-27",
+  "lastSyncDate": "2026-12-31",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 28,
-    "medium": 15,
+    "medium": 16,
     "hard": 5,
     "basic": 0
   },
@@ -58,7 +58,8 @@
     "LeetCode_Best_Time_to_Buy_and_Sell_Stock_III": true,
     "LeetCode_Buy_Two_Chocolates": true,
     "LeetCode_Running_Sum_of_1d_Array": true,
-    "LeetCode_Traffic_Signal_Color": true
+    "LeetCode_Traffic_Signal_Color": true,
+    "LeetCode_Min_Stack": true
   },
   "activityHistory": {
     "2025-12-15": 1,
@@ -90,9 +91,10 @@
     "2026-12-15": 2,
     "2026-12-16": 1,
     "2026-12-17": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-31": 1
   },
   "todayProblems": [
-    "Traffic Signal Color"
+    "Min Stack"
   ]
 }
